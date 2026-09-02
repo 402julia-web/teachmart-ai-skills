@@ -15,6 +15,9 @@ TeachMart 教育內容市集的 AI 創作部門 9 個職位 Skill，適用於 Cl
 | `07-marketing-materials.md` | 行銷素材設計師 | 海報 Banner IG 封面、Canva 提示詞 |
 | `08-social-media.md` | 社群經理 | 跨平台貼文、Hashtag 策略、發文排程 |
 | `09-project-manager.md` | 專案經理 | 任務拆解、考試季時程、交付清單 |
+| `10-content-strategy-os.md` | 內容策略 OS | 品牌母題、需求矩陣、核心素材、IG/FB/Threads 改寫規格、訊號回收 |
+
+> `10-content-strategy-os.md` 是內容的上位層，不是職位。`03-content-planner` 與 `08-social-media` 都在它的規則之下運作：先用它決定「做什麼、什麼切角」，再交給職位 Skill 執行。
 
 ## MCP 串接
 
